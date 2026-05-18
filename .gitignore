@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore generated Excel and HTML files (don't push scraped data to public github)
+*.xlsx
+*.html
+
+# Ignore Playwright stuff if any
+.playwright/
